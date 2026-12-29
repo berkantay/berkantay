@@ -9,6 +9,12 @@
 ---
 
 
+### 🎬 Building  
+- [compo](https://trycompo.com/): AI motion design editor for Mac and Claude Code
+
+
+---
+
 ### ✏️ Notes  
 - [berkant.me](https://berkant.me)
 
